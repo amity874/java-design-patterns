@@ -63,7 +63,7 @@ public class App {
             .withHairColor(HairColor.BLACK)
             .withWeapon(Weapon.DAGGER)
             .build();
-    System.out.println((mage.toString()));
+    System.out.println((mage.toString())+"n");
 
     var warrior =
         new Hero.Builder(Profession.WARRIOR, "Amberjill")
