@@ -63,7 +63,7 @@ public class App {
             .withHairColor(HairColor.BLACK)
             .withWeapon(Weapon.DAGGER)
             .build();
-    LOGGER.info(mage.toString());
+    System.out.println((mage.toString()));
 
     var warrior =
         new Hero.Builder(Profession.WARRIOR, "Amberjill")
@@ -72,13 +72,13 @@ public class App {
             .withArmor(Armor.CHAIN_MAIL)
             .withWeapon(Weapon.SWORD)
             .build();
-    LOGGER.info(warrior.toString());
+    System.out.println((warrior.toString()));
 
     var thief =
         new Hero.Builder(Profession.THIEF, "Desmond")
             .withHairType(HairType.BALD)
             .withWeapon(Weapon.BOW)
             .build();
-    LOGGER.info(thief.toString());
+    System.out.println((thief.toString()));
   }
 }
