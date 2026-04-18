@@ -64,6 +64,7 @@ public class App {
             .withWeapon(Weapon.DAGGER)
             .build();
     LOGGER.info(mage.toString());
+    System.out.println("Adding extra print");
 
     var warrior =
         new Hero.Builder(Profession.WARRIOR, "Amberjill")
